@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ドトール de ガチャ</title>
+	<!-- reset.css destyle -->
+	<link rel="stylesheet"
+  	href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"/>
+    <link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/3-7-1.css">
+	<link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Darumadrop+One&family=Kaisei+Decol&family=Noto+Sans+JP:wght@100..900&family=Palette+Mosaic&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Kaisei+Decol&family=Noto+Sans+JP:wght@100..900&family=Palette+Mosaic&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+	
+</head>
+	
+<body>
+<div id="splash">
+<div id="splash_logo"><img src="img/kigyoulogo.png" alt="" class="fadeUp"></div><!--画像部分は適宜差し換えてください-->
+<!--/splash--></div>
+<div id="container">
+
+<!--/container--></div>
+    <header>
+        <div class="logo">
+            <img src="img/kigyoulogo.png" alt="ドトールロゴ">
+        </div>
+		
+        <div class="openbtn"><span></span><span></span><span></span></div>
+			<nav id="g-nav">
+		<div id="g-nav-list"><!--ナビの数が増えた場合縦スクロールするためのdiv※不要なら削除-->
+		<ul>
+			<li><a href="#ddd">ホーム</a></li> 
+			<li><a href="#aaa">ドトール de ガチャとは</a></li> 
+			<li><a href="#bbb">利用方法</a></li> 
+			<li><a href="#ccc">ガチャ</a></li> 
+		</ul>
+</div>
+</nav>
+    </header>
+
+    <main>
+		
+    <section class="main-visual">
+        <div id="ddd" class="main-visual-text">
+            <h1>ドトール de ガチャ</h1>
+        </div>
+        <div class="main-visual-img">
+            <img src="img/ni02sozai01.jpg" alt="カフェ画像">
+		</div>
+    </section>
+		
+		
+	
+    
+        
+	
+<div class="box1">
+	<div id="aaa" class="box-title">ドトール de ガチャとは</div>
+	<div class="bun-img">
+		<div class="bun">
+			<p class="setumei">ドトールコーヒーのメニューを対象としたクーポンガチャです。</p>
+	    	<p class="setumei">ガチャを回して<b>ドトール商品との出会い</b>をお楽しみいただけます。</p>
+			<p class="setumei">お得なクーポンをゲットしてドトールを満喫しましょう♪</p>
+			<p class="setumei">今だけのお得なセットクーポン当たるかも？！</p>
+			<p class="setumei">※期間限定商品とモーニングは除きます。</p>
+		</div>
+		<div class="setumei2"><img src="img/ni02sozai03.png" alt="コーヒーカップ" class="coffee-image"></div>
+		</div>
+</div>
+		
+<div class="box2">
+	<div id="bbb" class="box-title">利用方法</div>
+	<p class="setumei">1.ガチャを回す。</p>
+	<p class="setumei">2.当たったクーポンを画面で確認。</p>
+	<p class="setumei">3.クーポンをドトール店舗で提示し、割引を受ける。</p>
+	<p class="setumei">※期間限定商品とモーニングは除きます。</p>
+	
+</div>
+
+<div id="ccc" class="box3">
+        <div class="box-title">ガチャ</div>
+        <div class="gacha-section">
+            <div class="gacha-sozai">
+				<img src="img/ni02sozai04 .png" alt="ガチャマシン" class="gacha-image" id="gacha-image">
+				<img id="gacha-owari" src="img/ni02sozai06.png" alt="ガチャおわり" />		 
+			</div>
+			<img id="myGif" src="img/ni02sozai05.gif" alt="ガチャ動画"  />
+			
+		　　
+           <button id="gacha-button" value="非表示"
+       onclick="document.getElementById('gacha-image').style.display = 'none';">ガチャを回す</button>
+            
+			<p id="gacha-description">今すぐガチャを回して、素敵なクーポンをゲットしよう！</p>
+            <div id="gacha-result" class="result-hidden">	
+                <p>結果: <span id="result-text"></span></p>
+				<svg id="barcode"></svg>	 
+                <button id="save-button">結果を保存</button>
+                
+                    
+                </div>
+            </div>
+        </div>
+
+		
+
+
+
+             
+    </main>
+
+
+    <footer>
+        
+        <p>© 2024 ドトールコーヒー</p>
+    </footer>
+    <script src="script/jquery-3.7.1.min.js"></script>
+	<script src="script/script.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+	<script>
+        // JsBarcodeを使ってバーコードを生成
+        JsBarcode("#barcode", "123456789012", {
+            format: "CODE128",
+            lineColor: "#000",
+            width: 2,
+            height: 100,
+            displayValue: true
+        });
+    </script>
+
+
+   
+</body>
+</html>
